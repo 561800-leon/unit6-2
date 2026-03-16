@@ -15,6 +15,9 @@ public class ThirdPersonMovement : MonoBehaviour
     {
         Cursor.lockState = CursorLockMode.Locked;
         Anim = gameObject.GetComponent<Animator>();
+
+        turnSmoothVelocity = 0;
+
     }
 
 
